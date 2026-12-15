@@ -1,0 +1,15 @@
+// Test PPD for the Mac pipeline check (US Letter and A4, 300 dpi, RGB).
+#include <font.defs>
+#include <media.defs>
+Manufacturer "Brother"
+ModelName "DCP-T536DW open test"
+Version 0.1
+Filter application/vnd.cups-raster 0 rastertobrpwg
+ColorDevice true
+*MediaSize Letter
+MediaSize A4
+HWMargins 0 0 0 0
+*Resolution rgb 8 0 0 0 "300dpi/300 dpi"
+ColorModel Gray/Greyscale w chunky 0
+*ColorModel RGB/Colour rgb chunky 0
+PCFileName "brtest.ppd"
